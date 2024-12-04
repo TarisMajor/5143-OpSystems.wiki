@@ -2,169 +2,109 @@
 
 - **[Operating System Basics](operating-system-basics)**
   - [Kernel](kernel)
-  - System Calls
-  - User Mode vs. Kernel Mode
-  - Bootstrapping/Boot Process
-  - Operating System Types:
-    - Batch Systems
-    - Time-Sharing Systems
-    - Real-Time Operating Systems
-    - Distributed Operating Systems
-    - Embedded Systems
+  - [System Calls](system-calls)
+  - [User Mode vs. Kernel Mode](user-mode-vs-kernel-mode)
+  - [Bootstrapping/Boot Process](bootstrapping-boot-process)
+  - [Operating System Types](operating-system-types):
+    - [Batch Systems](batch-systems)
+    - [Time-Sharing Systems](time-sharing-systems)
+    - [Real-Time Operating Systems](real-time-operating-systems)
+    - [Distributed Operating Systems](distributed-operating-systems)
+    - [Embedded Systems](embedded-systems)
 
 - **[Process Management](process-management)**
-  - Process
-  - Threads
-  - Process States (New, Ready, Running, Waiting, Terminated)
-  - Process Control Block (PCB)
-  - Context Switch
-  - **Multitasking**
-  - **Multiprocessing**
-  - **Multithreading**
-  - Process Synchronization
-  - Inter-Process Communication (IPC)
-    - Pipes
-    - Message Queues
-    - Shared Memory
-    - Sockets
+  - [Process](process)
+  - [Threads](threads)
+  - [Process States](process-states) (New, Ready, Running, Waiting, Terminated)
+  - [Process Control Block (PCB)](process-control-block-pcb)
+  - [Context Switch](context-switch)
+  - **[Multitasking](multitasking)**
+  - **[Multiprocessing](multiprocessing)**
+  - **[Multithreading](multithreading)**
+  - [Process Synchronization](process-synchronization)
+  - [Inter-Process Communication (IPC)](inter-process-communication-ipc)
+    - [Pipes](pipes)
+    - [Message Queues](message-queues)
+    - [Shared Memory](shared-memory)
+    - [Sockets](sockets)
 
 - **[Process Scheduling](process-scheduling)**
-  - CPU Scheduling
-  - Preemptive vs. Non-Preemptive Scheduling
-  - Scheduling Algorithms:
-    - First-Come, First-Served (FCFS)
-    - Shortest Job Next (SJN)
-    - Priority Scheduling
-    - Round Robin (RR)
-    - Shortest Remaining Time (SRT)
-    - Multi-Level Queue Scheduling
-    - Multi-Level Feedback Queue Scheduling
-    - Completely Fair Scheduler (CFS)
+  - [CPU Scheduling](cpu-scheduling)
+  - [Preemptive vs. Non-Preemptive Scheduling](preemptive-vs-non-preemptive-scheduling)
+  - [Scheduling Algorithms](scheduling-algorithms):
+    - [First-Come, First-Served (FCFS)](first-come-first-served-fcfs)
+    - [Shortest Job Next (SJN)](shortest-job-next-sjn)
+    - [Priority Scheduling](priority-scheduling)
+    - [Round Robin (RR)](round-robin-rr)
+    - [Shortest Remaining Time (SRT)](shortest-remaining-time-srt)
+    - [Multi-Level Queue Scheduling](multi-level-queue-scheduling)
+    - [Multi-Level Feedback Queue Scheduling](multi-level-feedback-queue-scheduling)
+    - [Completely Fair Scheduler (CFS)](completely-fair-scheduler-cfs)
 
 - **[Synchronization and Concurrency](synchronization-and-concurrency)**
-  - Critical Section
-  - Mutual Exclusion
-  - Race Conditions
-  - Semaphores
-  - Mutexes
-  - Monitors
-  - Deadlock
-  - Starvation
-  - Busy Waiting
-  - Condition Variables
-  - Spinlocks
-  - Atomic Operations
-  - Synchronization Problems:
-    - Producer-Consumer Problem
-    - Readers-Writers Problem
-    - Dining Philosophers Problem
-    - Sleeping Barber Problem
+  - [Critical Section](critical-section)
+  - [Mutual Exclusion](mutual-exclusion)
+  - [Race Conditions](race-conditions)
+  - [Semaphores](semaphores)
+  - [Mutexes](mutexes)
+  - [Monitors](monitors)
+  - [Deadlock](deadlock)
+  - [Starvation](starvation)
+  - [Busy Waiting](busy-waiting)
+  - [Condition Variables](condition-variables)
+  - [Spinlocks](spinlocks)
+  - [Atomic Operations](atomic-operations)
+  - [Synchronization Problems](synchronization-problems):
+    - [Producer-Consumer Problem](producer-consumer-problem)
+    - [Readers-Writers Problem](readers-writers-problem)
+    - [Dining Philosophers Problem](dining-philosophers-problem)
+    - [Sleeping Barber Problem](sleeping-barber-problem)
 
 - **[Deadlock](deadlock)**
-  - Deadlock Detection
-  - Deadlock Prevention
-  - Deadlock Avoidance
-  - Banker’s Algorithm
-  - Resource Allocation Graphs
-  - Circular Wait
-  - Hold and Wait
+  - [Deadlock Detection](deadlock-detection)
+  - [Deadlock Prevention](deadlock-prevention)
+  - [Deadlock Avoidance](deadlock-avoidance)
+  - [Banker’s Algorithm](bankers-algorithm)
+  - [Resource Allocation Graphs](resource-allocation-graphs)
+  - [Circular Wait](circular-wait)
+  - [Hold and Wait](hold-and-wait)
 
 - **[Memory Management](memory-management)**
-  - Logical Address vs. Physical Address
-  - Memory Allocation Techniques:
-    - Contiguous Allocation
-    - Non-Contiguous Allocation
-  - Paging
-  - Segmentation
-  - Page Tables
-    - Multi-Level Page Tables
-    - Inverted Page Tables
-  - Virtual Memory
-  - Page Fault
-  - Demand Paging
-  - Page Replacement Algorithms:
-    - First-In, First-Out (FIFO)
-    - Least Recently Used (LRU)
-    - Optimal Page Replacement
-    - Clock (Second-Chance) Algorithm
-  - Thrashing
-  - Fragmentation:
-    - Internal Fragmentation
-    - External Fragmentation
+  - [Logical Address vs. Physical Address](logical-address-vs-physical-address)
+  - [Memory Allocation Techniques](memory-allocation-techniques):
+    - [Contiguous Allocation](contiguous-allocation)
+    - [Non-Contiguous Allocation](non-contiguous-allocation)
+  - [Paging](paging)
+  - [Segmentation](segmentation)
+  - [Page Tables](page-tables)
+    - [Multi-Level Page Tables](multi-level-page-tables)
+    - [Inverted Page Tables](inverted-page-tables)
+  - [Virtual Memory](virtual-memory)
+  - [Page Fault](page-fault)
+  - [Demand Paging](demand-paging)
+  - [Page Replacement Algorithms](page-replacement-algorithms):
+    - [First-In, First-Out (FIFO)](first-in-first-out-fifo)
+    - [Least Recently Used (LRU)](least-recently-used-lru)
+    - [Optimal Page Replacement](optimal-page-replacement)
+    - [Clock (Second-Chance) Algorithm](clock-second-chance-algorithm)
+  - [Thrashing](thrashing)
+  - [Fragmentation](fragmentation):
+    - [Internal Fragmentation](internal-fragmentation)
+    - [External Fragmentation](external-fragmentation)
 
 - **[File Systems](file-systems)**
   - [File Structure](file-structure)
   - [File Attributes](file-attributes)
-  - File Operations
-  - File System Implementation
-  - Directory Structures:
-    - Single-Level Directory
-    - Two-Level Directory
-    - Tree-Structured Directory
-  - File Allocation Methods:
-    - Contiguous Allocation
-    - Linked Allocation
-    - Indexed Allocation
-  - Disk Scheduling Algorithms:
-    - First-Come, First-Served (FCFS)
-    - Shortest Seek Time First (SSTF)
-    - SCAN/Elevator
-    - Circular SCAN (C-SCAN)
-    - LOOK and C-LOOK
-  - Journaling
-  - RAID Levels
-  - Access Control Lists (ACL)
-
-- **[Input/Output Management](input/output-management)**
-  - Device Drivers
-  - Device Controllers
-  - Interrupts
-  - DMA (Direct Memory Access)
-  - Polling
-  - Spooling
-  - Disk Structure
-  - Disk Scheduling Algorithms (see File Systems)
-
-- **[Advanced Topics and Algorithms](advanced-topics-and-algorithms)**
-  - Virtualization
-  - Hypervisors
-  - Containerization
-  - Distributed Systems
-  - Distributed File Systems
-  - Remote Procedure Call (RPC)
-  - Distributed Synchronization
-  - Cloud Computing
-  - Real-Time Systems
-  - Hard vs. Soft Real-Time Systems
-  - Algorithms:
-    - Peterson’s Algorithm
-    - Lamport’s Bakery Algorithm
-    - Readers-Writers Variations
-    - Ricart–Agrawala Algorithm (Distributed Mutual Exclusion)
-    - Bully Election Algorithm
-    - Ring Election Algorithm
-
-- **[Networking Concepts](networking-concepts)**
-  - Network Protocols (TCP/IP)
-  - Socket Programming
-  - Network File System (NFS)
-  - Remote Memory Access
-  - Packet Scheduling
-  - Fair Queuing
-  - Weighted Fair Queuing
-
-- **[Miscellaneous](miscellaneous)**
-  - System Performance
-    - Benchmarking
-    - Throughput
-    - Latency
-  - System Calls (e.g., fork, exec, wait, read, write)
-  - Kernel Types:
-    - Monolithic Kernel
-    - Microkernel
-    - Hybrid Kernel
-    - Exokernel
-  - Virtual Machines (VMs)
-  - Resource Allocation
-  - Debugging Tools (strace, gdb)
-  - Synchronization Hardware (Test-and-Set, Compare-and-Swap)
+  - [File Operations](file-operations)
+  - [File System Implementation](file-system-implementation)
+  - [Directory Structures](directory-structures):
+    - [Single-Level Directory](single-level-directory)
+    - [Two-Level Directory](two-level-directory)
+    - [Tree-Structured Directory](tree-structured-directory)
+  - [File Allocation Methods](file-allocation-methods)
+    - [Contiguous Allocation](contiguous-allocation)
+    - [Linked Allocation](linked-allocation)
+    - [Indexed Allocation](indexed-allocation)
+  - [Disk Scheduling Algorithms](disk-scheduling-algorithms)
+    - [First-Come, First-Served (FCFS)](first-come-first-served-fcfs)
+    - [Shortest Seek Time First (SSTF)](shortes

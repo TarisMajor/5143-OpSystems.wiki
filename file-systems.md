@@ -2,7 +2,7 @@
 The file structure in an operating system defines how data is logically stored and organized. It's crucial for efficient data retrieval and storage management.
 
 ### [File Attributes](file-attributes)
-Attributes are metadata associated with files, including:
+[Attributes](file-attributes) are metadata associated with files, including:
 - **Name**: The file's identifier.
 - **Type**: Indicates the file's content type (e.g., text, binary).
 - **Location**: Where the file is stored on the disk.

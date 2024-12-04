@@ -26,3 +26,18 @@
 ### Disk Scheduling Algorithms
 **Disk scheduling algorithms** are used to determine the order in which disk I/O requests are processed. Common algorithms include First-Come-First-Served (FCFS), Shortest Seek Time First (SSTF), and Elevator (SCAN) scheduling.
 
+### Sources:
+[Disk Scheduling - GeeksforGeeks](https://www.geeksforgeeks.org/disk-scheduling-algorithms/)
+[Spooling - Wikipedia](https://en.wikipedia.org/wiki/Spooling)
+[Polling (Computer Science) - Wikipedia](https://en.wikipedia.org/wiki/Polling_(computer_science))
+[Direct Memory Access - Wikipedia](https://en.wikipedia.org/wiki/Direct_memory_access)
+[Interrupt - Wikipedia](https://en.wikipedia.org/wiki/Interrupt)
+[Computer Peripherals - Device Controller](https://www.geeksforgeeks.org/introduction-of-i-o-devices-and-device-drivers/)
+[Device Driver - Wikipedia](https://en.wikipedia.org/wiki/Device_driver)
+
+
+
+
+
+
+

@@ -15,7 +15,7 @@
 - **[Process Management](process-management)**
   - [Process](process)
   - [Threads](threads)
-  - [Process States](process-states)
+  - [Process States](process-states) (New, Ready, Running, Waiting, Terminated)
   - [Process Control Block (PCB)](process-control-block-pcb)
   - [Context Switch](context-switch)
   - **[Multitasking](multitasking)**
@@ -107,4 +107,64 @@
     - [Indexed Allocation](indexed-allocation)
   - [Disk Scheduling Algorithms](disk-scheduling-algorithms)
     - [First-Come, First-Served (FCFS)](first-come-first-served-fcfs)
-    - [Shortest Seek Time First (SSTF)](shortes
+    - [Shortest Seek Time First (SSTF)](shortest-seek-time-first-sstf)
+    - [SCAN/Elevator](scan-elevator)
+    - [Circular SCAN (C-SCAN)](circular-scan)
+    - [LOOK and C-LOOK](look-and-c-look)
+  - [Journaling](journaling)
+  - [RAID Levels](raid-levels)
+  - [Access Control Lists (ACL)](access-control-lists)
+
+- **[Input/Output Management](input-output-management)**
+  - [Device Drivers](device-drivers)
+  - [Device Controllers](device-controllers)
+  - [Interrupts](interrupts)
+  - [DMA (Direct Memory Access)](dma-direct-memory-access)
+  - [Polling](polling)
+  - [Spooling](spooling)
+  - [Disk Structure](disk-structure)
+  - Disk Scheduling Algorithms (see [File Systems](#file-systems))
+
+- **[Advanced Topics and Algorithms](advanced-topics-and-algorithms)**
+  - [Virtualization](virtualization)
+  - [Hypervisors](hypervisors)
+  - [Containerization](containerization)
+  - [Distributed Systems](distributed-systems)
+  - [Distributed File Systems](distributed-file-systems)
+  - [Remote Procedure Call (RPC)](remote-procedure-call-rpc)
+  - [Distributed Synchronization](distributed-synchronization)
+  - [Cloud Computing](cloud-computing)
+  - [Real-Time Systems](real-time-systems)
+  - [Hard vs. Soft Real-Time Systems](hard-vs-soft-real-time-systems)
+  - [Algorithms](algorithms):
+    - [Peterson’s Algorithm](petersons-algorithm)
+    - [Lamport’s Bakery Algorithm](lamports-bakery-algorithm)
+    - [Readers-Writers Variations](readers-writers-variations)
+    - [Ricart–Agrawala Algorithm (Distributed Mutual Exclusion)](ricart-agrawala-algorithm)
+    - [Bully Election Algorithm](bully-election-algorithm)
+    - [Ring Election Algorithm](ring-election-algorithm)
+
+- **[Networking Concepts](networking-concepts)**
+  - [Network Protocols (TCP/IP)](network-protocols-tcp-ip)
+  - [Socket Programming](socket-programming)
+  - [Network File System (NFS)](network-file-system-nfs)
+  - [Remote Memory Access](remote-memory-access)
+  - [Packet Scheduling](packet-scheduling)
+  - [Fair Queuing](fair-queuing)
+  - [Weighted Fair Queuing](weighted-fair-queuing)
+
+- **[Miscellaneous](miscellaneous)**
+  - [System Performance](system-performance)
+    - [Benchmarking](benchmarking)
+    - [Throughput](throughput)
+    - [Latency](latency)
+  - [System Calls](system-calls)
+  - [Kernel Types](kernel-types):
+    - [Monolithic Kernel](monolithic-kernel)
+    - [Microkernel](microkernel)
+    - [Hybrid Kernel](hybrid-kernel)
+    - [Exokernel](exokernel)
+  - [Virtual Machines (VMs)](virtual-machines-vms)
+  - [Resource Allocation](resource-allocation)
+  - [Debugging Tools](debugging-tools) (strace, gdb)
+  - [Synchronization Hardware](synchronization-hardware) (Test-and-Set, Compare-and-Swap)

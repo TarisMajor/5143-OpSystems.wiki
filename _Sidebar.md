@@ -15,7 +15,7 @@
 - **[Process Management](process-management)**
   - [Process](process)
   - [Threads](threads)
-  - [Process States](process-states) (New, Ready, Running, Waiting, Terminated)
+  - [Process States](process-states)
   - [Process Control Block (PCB)](process-control-block-pcb)
   - [Context Switch](context-switch)
   - **[Multitasking](multitasking)**

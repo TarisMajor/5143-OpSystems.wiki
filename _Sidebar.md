@@ -1,6 +1,6 @@
 # Wiki Sidebar: Operating Systems Concepts
 
-- **[Operating System Basics](#1-operating-system-basics)**
+- **[Operating System Basics](operating-system-basics)**
   - [Kernel](kernel)
   - System Calls
   - User Mode vs. Kernel Mode
@@ -12,7 +12,7 @@
     - Distributed Operating Systems
     - Embedded Systems
 
-- **[Process Management](#2-process-management)**
+- **[Process Management](process-management)**
   - Process
   - Threads
   - Process States (New, Ready, Running, Waiting, Terminated)
@@ -28,7 +28,7 @@
     - Shared Memory
     - Sockets
 
-- **[Process Scheduling](#3-process-scheduling)**
+- **[Process Scheduling](process-scheduling)**
   - CPU Scheduling
   - Preemptive vs. Non-Preemptive Scheduling
   - Scheduling Algorithms:
@@ -41,7 +41,7 @@
     - Multi-Level Feedback Queue Scheduling
     - Completely Fair Scheduler (CFS)
 
-- **[Synchronization and Concurrency](#4-synchronization-and-concurrency)**
+- **[Synchronization and Concurrency](synchronization-and-concurrency)**
   - Critical Section
   - Mutual Exclusion
   - Race Conditions
@@ -60,7 +60,7 @@
     - Dining Philosophers Problem
     - Sleeping Barber Problem
 
-- **[Deadlock](#5-deadlock)**
+- **[Deadlock](deadlock)**
   - Deadlock Detection
   - Deadlock Prevention
   - Deadlock Avoidance
@@ -69,7 +69,7 @@
   - Circular Wait
   - Hold and Wait
 
-- **[Memory Management](#6-memory-management)**
+- **[Memory Management](memory-management)**
   - Logical Address vs. Physical Address
   - Memory Allocation Techniques:
     - Contiguous Allocation
@@ -92,7 +92,7 @@
     - Internal Fragmentation
     - External Fragmentation
 
-- **[File Systems](#7-file-systems)**
+- **[File Systems](file-systems)**
   - File Structure
   - File Attributes
   - File Operations
@@ -115,7 +115,7 @@
   - RAID Levels
   - Access Control Lists (ACL)
 
-- **[Input/Output Management](#8-inputoutput-management)**
+- **[Input/Output Management](input/output-management)**
   - Device Drivers
   - Device Controllers
   - Interrupts
@@ -125,7 +125,7 @@
   - Disk Structure
   - Disk Scheduling Algorithms (see File Systems)
 
-- **[Advanced Topics and Algorithms](#9-advanced-topics-and-algorithms)** *(optional)*
+- **[Advanced Topics and Algorithms](advanced-topics-and-algorithms)**
   - Virtualization
   - Hypervisors
   - Containerization
@@ -144,7 +144,7 @@
     - Bully Election Algorithm
     - Ring Election Algorithm
 
-- **[Networking Concepts](#10-networking-concepts)** *(optional)*
+- **[Networking Concepts](networking-concepts)**
   - Network Protocols (TCP/IP)
   - Socket Programming
   - Network File System (NFS)
@@ -153,7 +153,7 @@
   - Fair Queuing
   - Weighted Fair Queuing
 
-- **[Miscellaneous](#11-miscellaneous)**
+- **[Miscellaneous](miscellaneous)**
   - System Performance
     - Benchmarking
     - Throughput

@@ -93,8 +93,8 @@
     - External Fragmentation
 
 - **[File Systems](file-systems)**
-  - File Structure
-  - File Attributes
+  - [File Structure](file-structure)
+  - [File Attributes](file-attributes)
   - File Operations
   - File System Implementation
   - Directory Structures:

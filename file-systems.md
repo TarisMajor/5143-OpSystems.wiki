@@ -10,6 +10,8 @@ Attributes are metadata associated with files, including:
 - **Protection**: Permissions indicating who can read, write, or execute the file.
 - **Timestamps**: Information on creation, modification, and access times.
 
+![100_000-files_5-bytes_each_--_400_megs_of_slack_space](https://github.com/user-attachments/assets/de07d5d8-929a-4a69-88bc-b67d8207888a)
+
 ### [File Operations](file-operations)
 Common operations include:
 - **Create**: Creating a new file.

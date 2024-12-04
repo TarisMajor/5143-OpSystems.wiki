@@ -1,9 +1,11 @@
-Sure, here's a high-level description of each term along with sources:
+![MMU_and_IOMMU svg](https://github.com/user-attachments/assets/cc5a99b6-34b1-46a3-a02c-aaded4438ff5)
 
 ### Device Drivers
 **Device drivers** are software programs that allow a computer's operating system to communicate with hardware devices, such as printers, graphics cards, and network adapters. They act as a bridge between the hardware and the software, ensuring that the devices function correctly.
 
 ### Device Controllers
+
+
 **Device controllers** are hardware components that manage the communication between the CPU and peripheral devices. They handle the incoming and outgoing signals, converting data from the device into a format that the CPU can understand.
 
 ### Interrupts

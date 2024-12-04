@@ -1,7 +1,7 @@
 # Wiki Sidebar: Operating Systems Concepts
 
 - **[Operating System Basics](#1-operating-system-basics)**
-  - Kernel
+  - [Kernel](kernel)
   - System Calls
   - User Mode vs. Kernel Mode
   - Bootstrapping/Boot Process

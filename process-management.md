@@ -10,17 +10,17 @@ The concept of process management can be traced back to the early development of
 
 Sub-Features of Process Management
 
-1. Process Creation and Termination
+1. [Process Creation and Termination]
 
 Creation: The operating system provides mechanisms for creating new processes. This process typically involves allocating system resources, creating a process control block (PCB), and initializing the process state.
 
 Termination: When a process finishes its execution or is killed, the operating system handles its termination by releasing resources, closing files, and updating the process table.
 
-2.Process Scheduling
+2. [Threads](threads)
 
-Scheduling refers to the way the operating system allocates the CPU to different processes. This is managed by the scheduler and is crucial for ensuring efficient process execution in a multi-tasking environment. Scheduling algorithms (such as Round Robin, First Come First Serve, Shortest Job First) determine how processes are queued for execution.
+A thread is the smallest unit of execution within a process. It is a lightweight, smaller entity within a process that shares the same memory space and resources (such as open files and variables) but can execute independently. Threads allow for more efficient use of CPU time by performing multiple operations concurrently within a single process. Each thread within a process operates with its own program counter, registers, and stack, but they all share the same address space, meaning they can communicate directly with each other.
 
-3. Process States
+3. [Process States](process-states)
 
 A process transitions through several states during its lifecycle. These include:
 
@@ -30,35 +30,35 @@ Running: The process is currently being executed.
 Waiting (Blocked): The process is waiting for some event (like I/O) to occur.
 Terminated: The process has finished execution.
 
-4. Process Control Block (PCB)
+4. [Process Control Block (PCB)](process-control-block)
 
 The PCB is a data structure that contains critical information about the process, including its state, program counter, CPU registers, memory management information, and I/O status. The PCB is maintained by the operating system for each process and is used for context switching.
 
-5. Context Switching
+5. [Context Switching](context-switching)
 
 Context switching is the process of saving the state of a running process and loading the state of the next process that is scheduled to run. This allows the operating system to multitask by switching between processes and allocating CPU time efficiently.
 
-6. Multitasking and Multiprocessing
+6. [Multitasking and Multiprocessing](multitasking)(multiprocessing)
 
 Multitasking allows multiple processes to share the CPU by rapidly switching between them (time-sharing).
 
 Multiprocessing involves using multiple CPUs or cores to execute processes concurrently, improving performance by parallel execution.
 
-7. Process Synchronization
+7. [Process Synchronization](process-synchronization)
 
 Process synchronization involves ensuring that multiple processes do not conflict with each other when accessing shared resources. This is achieved through mechanisms such as semaphores, mutexes, and locks, which help avoid race conditions and ensure consistent results.
 
-8. Inter-Process Communication (IPC)
+8. [Inter-Process Communication (IPC)](inter-process-communication)
 
 IPC refers to the various mechanisms used by processes to communicate with one another, exchange data, and synchronize their actions. Common IPC methods include pipes, message queues, shared memory, and sockets.
 
-9. Process Prioritization
+9. [Process Prioritization](process-prioritization)
 
 Processes can be assigned priorities based on their importance, urgency, or resource requirements. Priority scheduling algorithms ensure that higher-priority processes are executed before lower-priority ones.
 
-10. Deadlock Management
+10. [Multithreading](multithreading)
 
-Deadlock occurs when two or more processes are blocked indefinitely, waiting for each other’s resources. Process management includes techniques to detect, prevent, or recover from deadlock situations.
+Multithreading refers to the ability of an operating system or application to execute multiple threads concurrently within a single process. It allows a process to have multiple execution paths, enabling it to perform multiple tasks at once. Multithreading improves the efficiency of programs by better utilizing CPU resources, especially in multi-core processors. It is different from multitasking, where the operating system switches between multiple independent processes. In multithreading, the operating system switches between threads within the same process.
 
 Importance of Process Management
 

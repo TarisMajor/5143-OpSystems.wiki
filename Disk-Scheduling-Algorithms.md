@@ -19,3 +19,8 @@
    - **Definition**: The LOOK algorithm is a variation of SCAN where the disk arm moves in one direction until it reaches the furthest request in that direction, then reverses direction to service the remaining requests. The C-LOOK algorithm is similar to C-SCAN, in that it moves the disk arm in one direction, but once it reaches the last request, it jumps directly to the opposite end without servicing requests along the way. Both algorithms aim to reduce unnecessary movements and provide more efficient disk scheduling.
 
 
+### **Sources**: 
+- [Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). *Operating System Concepts* (10th Edition)](https://www.amazon.com/Operating-System-Concepts-Abraham-Silberschatz/dp/1119456339)
+- [Tanenbaum, A. S., & Bos, H. (2014). *Modern Operating Systems* (4th Edition)](https://www.amazon.com/Modern-Operating-Systems-4th/dp/013359162X)
+- [Stallings, W. (2018). *Operating Systems: Internals and Design Principles* (9th Edition)](https://www.amazon.com/Operating-Systems-Internals-Design-Principles/dp/0134670957)
+- [ChatGPT](https://chatgpt.com/)

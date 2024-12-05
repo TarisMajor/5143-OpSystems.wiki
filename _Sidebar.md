@@ -106,7 +106,7 @@
     - [Linked Allocation](linked-allocation)
     - [Indexed Allocation](indexed-allocation)
   - [Disk Scheduling Algorithms](disk-scheduling-algorithms)
-    - [First-Come, First-Served (FCFS)](First‐Come-First‐Served)
+    - [First-Come, First-Served (FCFS)](First‐Come‐First‐Served)
     - [Shortest Seek Time First (SSTF)](shortest-seek-time-first-sstf)
     - [SCAN/Elevator](scan-elevator)
     - [Circular SCAN (C-SCAN)](circular-scan)

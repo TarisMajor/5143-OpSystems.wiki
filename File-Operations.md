@@ -43,4 +43,4 @@ File operations are fundamental to the functionality of file systems and are int
 - [Modern Operating Systems by Andrew S. Tanenbaum](https://www.amazon.com/Modern-Operating-Systems-Andrew-Tanenbaum/dp/013359162X)
 - [File System Interface - GeeksforGeeks](https://www.geeksforgeeks.org/file-system-interface-in-operating-system/)
 - [Wikipedia - File System](https://en.wikipedia.org/wiki/File_system)
-- [ChatGPT](chatgpt.com)
+- [ChatGPT](https://chatgpt.com/)

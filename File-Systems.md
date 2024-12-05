@@ -47,7 +47,7 @@ An index block points to the file’s scattered blocks, combining efficient acce
 
 ### [Disk Scheduling Algorithms](disk-scheduling-algorithms)
 
-- #### [First-Come, First-Served (FCFS)](First‐Come, First‐Served (FCFS))
+- #### [First-Come, First-Served (FCFS)](First‐Come-First‐Served)
 Processes disk requests in the order they arrive, simple but can lead to inefficiency.
 
 - #### [Shortest Seek Time First (SSTF)](shortest-seek-time-first)

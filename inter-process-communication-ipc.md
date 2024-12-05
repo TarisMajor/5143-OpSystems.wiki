@@ -17,3 +17,10 @@ Shared memory allows multiple processes to access the same block of memory, faci
 [Sockets](sockets)
 
 A socket is an endpoint for sending or receiving data across a network. Sockets provide a standardized interface for network communication. They allow processes on different machines to communicate with each other over a network (or even within the same machine). Sockets can be used for both stream-based (TCP) and datagram-based (UDP) communication.
+
+Sources
+
+Tanenbaum, A. S., & Woodhull, D. J. (2009). Operating Systems: Design and Implementation (3rd ed.). Prentice Hall.
+Stallings, W. (2017). Operating Systems: Internals and Design Principles (9th ed.). Pearson Education.
+Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). Operating System Concepts (9th ed.). Wiley.
+Andrew S. Tanenbaum (2007). Modern Operating Systems (3rd ed.). Pearson.

@@ -53,7 +53,7 @@ Processes disk requests in the order they arrive, simple but can lead to ineffic
 - #### [Shortest Seek Time First (SSTF)](shortest-seek-time-first-sstf)
 Selects the request closest to the current head position, optimizing seek time but can cause starvation.
 
-- #### [SCAN/Elevator](scan/elevator)
+- #### [SCAN/Elevator](scan)
 The disk arm moves in one direction, fulfilling requests until it reaches the end, then reverses direction.
 
 - #### [Circular SCAN (C-SCAN)](circular-scan)

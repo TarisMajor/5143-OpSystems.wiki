@@ -10,7 +10,9 @@ Sockets are widely used for communication in distributed systems, where processe
 
 Client-Server Applications: A client communicates with a server using a socket to send and receive requests or data.
 Web Communication: Web browsers and web servers communicate over HTTP using sockets.
+
 Multiplayer Games: Game clients communicate with servers over sockets to exchange game state and player actions.
+
 Examples
 Web Servers: A web server like Apache or Nginx communicates with clients over TCP sockets to handle HTTP requests.
 Networked Applications: A chat application uses sockets to send messages between users in real time.

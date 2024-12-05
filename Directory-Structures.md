@@ -1,7 +1,8 @@
 ### **Directory Structures**:
 - **Definition**: Directory structures refer to the way in which files and directories (folders) are organized and stored in a file system. These structures allow the operating system to manage and locate files efficiently. The organization can range from simple, flat structures to complex, hierarchical systems, depending on the needs of the system and the number of files involved. Directory structures provide a logical framework that helps users and systems find, store, and manage files with ease.
 
-Here are high-level definitions for the types of directory structures, along with sources for further reading:
+![FoldersByQuarter](https://github.com/user-attachments/assets/428ea784-c4df-48a1-8cb1-3b92d54c7926)
+
 
 1. **[Single-Level Directory](single-level-directory)**:
    - **Definition**: A single-level directory structure is the simplest form of file organization, where all files are stored in one directory. There is no hierarchy or subdirectory structure; every file resides at the same level, making it straightforward but inefficient for large numbers of files.

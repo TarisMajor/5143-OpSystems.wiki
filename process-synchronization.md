@@ -62,8 +62,9 @@ File Systems: In file systems, when multiple processes or threads try to access 
 
 Distributed Systems: In distributed systems, such as blockchain or distributed databases, synchronization ensures that processes across different machines or nodes remain consistent. For example, in a distributed transaction system, synchronization ensures that updates to the database are applied in the correct order.
 
-Challenges in Process Synchronization
-Deadlock: One of the main challenges in process synchronization is deadlock, where two or more processes are stuck in a cycle of waiting for resources, with no process being able to proceed. Deadlock can occur if processes do not request resources in a consistent order.
+Challenges in Process Synchronization Deadlock:
+
+One of the main challenges in process synchronization is deadlock, where two or more processes are stuck in a cycle of waiting for resources, with no process being able to proceed. Deadlock can occur if processes do not request resources in a consistent order.
 
 Race Conditions: Race conditions can occur when two or more processes attempt to access shared resources concurrently, leading to unpredictable results. Proper synchronization mechanisms must be employed to avoid race conditions.
 

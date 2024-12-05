@@ -38,4 +38,4 @@ The Completely Fair Scheduler (CFS) is a CPU scheduling algorithm used in modern
 2. **Modern Operating Systems** by Andrew S. Tanenbaum and Herbert Bos
 3. **Introduction to Operating Systems** by H.M. Deitel, Paul J. Deitel, and David R. Choffnes
 4. **Operating Systems: Design and Implementation** by Andrew S. Tanenbaum
-
+5. **ChatGPT**

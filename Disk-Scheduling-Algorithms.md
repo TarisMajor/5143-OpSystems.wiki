@@ -1,6 +1,6 @@
 ![types-of-disk-scheduling-algorithm](https://github.com/user-attachments/assets/097f2f2d-7563-41ac-a852-259f241d1064)
 
-**Disk Scheduling Algorithms**:
+## **Disk Scheduling Algorithms**:
    - **Definition**: Disk scheduling algorithms are techniques used by the operating system to decide the order in which disk I/O operations (reads and writes) are processed. These algorithms aim to minimize the seek time (the time taken for the disk arm to move to the correct position) and improve overall disk performance by reducing waiting times for disk access requests.
 
 1. **[First-Come, First-Served (FCFS)](first-come-first-served)**:

@@ -29,3 +29,4 @@ Hold and wait is another condition that can lead to deadlock. It occurs when a p
 - Modern Operating Systems by Andrew S. Tanenbaum and Herbert Bos
 - Introduction to Operating Systems by H.M. Deitel, Paul J. Deitel, and David R. Choffnes
 - Operating Systems: Design and Implementation by Andrew S. Tanenbaum
+- ChatGPT

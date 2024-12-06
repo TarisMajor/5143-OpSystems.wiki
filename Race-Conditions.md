@@ -22,10 +22,10 @@
 
 #### Solutions for Preventing Race Conditions
 
-1. **Mutex (Mutual Exclusion)**: Using mutex locks to ensure that only one process or thread can access a shared resource at a time, preventing concurrent access.
-2. **Semaphores**: Implementing semaphores to control access to shared resources and manage the execution order of processes or threads.
-3. **Atomic Operations**: Using atomic operations to perform actions on shared resources without interruption, ensuring consistency.
-4. **Monitors**: Employing monitors to encapsulate shared resources and provide synchronized access through condition variables.
+1. **[Mutex (Mutual Exclusion)](Mutual-Exclusion)**: Using mutex locks to ensure that only one process or thread can access a shared resource at a time, preventing concurrent access.
+2. **[Semaphores](Semaphores)**: Implementing semaphores to control access to shared resources and manage the execution order of processes or threads.
+3. **[Atomic Operations](Atomic-Operations)**: Using atomic operations to perform actions on shared resources without interruption, ensuring consistency.
+4. **[Monitors](Monitors)**: Employing monitors to encapsulate shared resources and provide synchronized access through condition variables.
 5. **Synchronization Primitives**: Utilizing various synchronization primitives such as condition variables, barriers, and reader-writer locks to coordinate access to shared resources.
 
 #### Examples of Race Conditions

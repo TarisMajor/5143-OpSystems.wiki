@@ -32,7 +32,7 @@
   - [CPU Scheduling](cpu-scheduling)
   - [Preemptive vs. Non-Preemptive Scheduling](preemptive-vs-non-preemptive-scheduling)
   - [Scheduling Algorithms](scheduling-algorithms):
-    - [First-Come, First-Served (FCFS)](First-Come-First-Served)
+    - [First-Come, First-Served (FCFS)](First‐Come‐First‐Served)
     - [Shortest Job Next (SJN)](shortest-job-next-sjn)
     - [Priority Scheduling](priority-scheduling)
     - [Round Robin (RR)](round-robin-rr)

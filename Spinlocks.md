@@ -57,7 +57,7 @@ In this example, `spinlock_acquire` uses an atomic test-and-set operation to acq
 
 1. **[Mutexes](Mutual-Exclusion)**: Unlike spinlocks, mutexes put the thread to sleep while waiting for the lock, reducing CPU usage but introducing context-switching overhead.
 2. **[Semaphores](Semaphores)**: Semaphores can control access to a resource by multiple threads, allowing for more complex synchronization patterns.
-3. **[Condition Variables](Conditional-Variables)**: Used for synchronization where threads need to wait for specific conditions to be met.
+3. **[Condition Variables](Condition-Variables)**: Used for synchronization where threads need to wait for specific conditions to be met.
 
 #### Sources for Further Reading
 

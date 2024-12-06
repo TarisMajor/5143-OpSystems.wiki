@@ -17,8 +17,8 @@
 #### Common Synchronization Mechanisms for Mutual Exclusion
 
 1. **Mutex (Mutual Exclusion Object)**: A mutex is a synchronization primitive that ensures mutual exclusion by allowing only one process or thread to acquire the lock and enter the critical section at a time. Other processes or threads must wait until the lock is released.
-2. **Semaphore**: A semaphore is a synchronization primitive that can control access to a resource by multiple processes or threads. A binary semaphore (also known as a mutex) can provide mutual exclusion, while a counting semaphore can manage multiple simultaneous accesses.
-3. **Monitor**: A monitor is a high-level synchronization construct that combines mutual exclusion and condition variables. It allows processes or threads to wait for certain conditions to be met before entering the critical section.
+2. **[Semaphore](Semaphore)**: A semaphore is a synchronization primitive that can control access to a resource by multiple processes or threads. A binary semaphore (also known as a mutex) can provide mutual exclusion, while a counting semaphore can manage multiple simultaneous accesses.
+3. **[Monitor](Monitor)**: A monitor is a high-level synchronization construct that combines mutual exclusion and condition variables. It allows processes or threads to wait for certain conditions to be met before entering the critical section.
 
 #### Conditions for Mutual Exclusion
 

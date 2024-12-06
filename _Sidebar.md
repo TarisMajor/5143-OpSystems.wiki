@@ -46,7 +46,7 @@
   - [Mutual Exclusion](mutual-exclusion)
   - [Race Conditions](race-conditions)
   - [Semaphores](semaphores)
-  - [Mutexes](mutexes)
+  - [Mutexes](mutual-exclusion)
   - [Monitors](monitors)
   - [Deadlock](deadlock)
   - [Starvation](starvation)

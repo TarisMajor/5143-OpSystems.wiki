@@ -9,7 +9,7 @@ CPU scheduling is a subset of process scheduling that specifically determines th
 ### [Preemptive vs. Non-Preemptive Scheduling](preemptive-vs-non-preemptive-scheduling)
 Preemptive scheduling allows the operating system to interrupt a currently running process and allocate CPU time to another process. Non-preemptive scheduling, on the other hand, allows processes to run to completion without interruption unless they voluntarily yield control.
 
-### [First-Come, First-Served (FCFS)](First-Come-First-Served)
+### [First-Come, First-Served (FCFS)](First‐Come‐First‐Served)
 First-Come, First-Served (FCFS) is a simple CPU scheduling algorithm that schedules processes in the order they arrive in the ready queue, without preemption. The first process to arrive is executed first.
 
 ### [Shortest Job Next (SJN)](shortest-job-next-sjn)

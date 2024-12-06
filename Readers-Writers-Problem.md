@@ -1,4 +1,4 @@
-![download](https://github.com/user-attachments/assets/a4e1540f-2fea-40b3-ae36-bc607e4cbef8)
+![reader-writer-problem-1024x640](https://github.com/user-attachments/assets/b2d5c37f-acf4-4819-8cfe-57e1e0d9837a)
 
 The **Readers-Writers Problem** is a classic synchronization problem in computer science that involves coordinating access to a shared resource (such as a database) by multiple threads, which can either read or write. The main challenge is to allow multiple readers to access the resource simultaneously while ensuring that only one writer can access the resource at a time.
 

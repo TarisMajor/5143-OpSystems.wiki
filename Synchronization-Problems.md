@@ -1,3 +1,4 @@
+![slide_40](https://github.com/user-attachments/assets/dc91d719-ca69-4e22-8639-1599ac7d7c6b)
 
 
 ### [Synchronization Problems](synchronization-problems)

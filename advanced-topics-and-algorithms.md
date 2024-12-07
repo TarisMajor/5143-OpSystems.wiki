@@ -24,15 +24,18 @@ Key sub-topics in Advanced Topics and Algorithms include:
 [Hard vs. Soft Real-Time Systems](hard-vs-soft-real-time-systems): Distinguishing between systems with strict deadlines (hard real-time) and systems that allow some flexibility in meeting deadlines (soft real-time).
 Additionally, Advanced Algorithms cover crucial methods for solving complex computational problems:
 
-[Peterson’s Algorithm](petersons-algorithm): A mutual exclusion algorithm designed for two processes to ensure that only one process can enter the critical section at a time.
+[Algorithms](algorithms) are step-by-step procedures or formulas for solving problems and performing computations. They are the foundation of computer science and are designed to process data, perform calculations, automate reasoning tasks, and solve computational problems in a finite number of steps. Algorithms can be categorized based on their function, complexity, and application. The design and analysis of algorithms are essential for improving performance, scalability, and efficiency in computing systems. Some special algorithms are:
 
-[Lamport’s Bakery Algorithm](Lamports-bakery-algorithm): A fair mutual exclusion algorithm that assigns numbers to processes, ensuring that they enter the critical section in numerical order.
+[Peterson’s Algorithm](petersons-algorithm)
 
-[Readers-Writers Variations](readers-writers-variations): Solutions to the synchronization problem where multiple readers can access a shared resource concurrently, but writers require exclusive access.
+[Lamport’s Bakery Algorithm](Lamports-bakery-algorithm)
 
-[Ricart–Agrawala Algorithm](ricart-agrawala-algorithm) (Distributed Mutual Exclusion): A distributed mutual exclusion algorithm that uses a request-reply mechanism to ensure that only one process can access a critical section at a time.
+[Readers-Writers Variations](readers-writers-variations)
 
-[Bully Election Algorithm](bully-election-algorithm): A leader election algorithm in distributed systems where the highest-ranked process takes control, and others accept the decision if the current leader fails.
+[Ricart–Agrawala Algorithm](ricart-agrawala-algorithm) (Distributed Mutual Exclusion)
 
-[Ring Election Algorithm](ring-election-algorithm): A leader election algorithm in distributed systems that arranges processes in a logical ring, passing messages to determine the highest-ranked leader.
+[Bully Election Algorithm](bully-election-algorithm)
+
+[Ring Election Algorithm](ring-election-algorithm)
+
 These topics and algorithms are vital for developing robust, efficient, and scalable systems capable of handling the complexities of modern computing environments.

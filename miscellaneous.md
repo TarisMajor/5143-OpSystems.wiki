@@ -12,7 +12,7 @@ Benchmarking is the process of measuring the performance of a system or its comp
 
 Throughput refers to the amount of data a system can process or transfer in a given period, typically measured in bits per second (bps) or operations per second (ops). In networking, throughput represents the data rate of successful transmissions, while in systems like databases, it measures the number of transactions or queries processed.
 
-### [Latency](#latency)
+### [Latency](latency)
 
 Latency is the delay between the initiation of an action and the system's response. It is usually measured in milliseconds (ms) and is critical in environments where real-time performance is essential, such as video streaming, gaming, or financial transactions. High latency can negatively affect the user experience and the responsiveness of a system.
 

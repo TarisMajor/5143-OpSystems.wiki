@@ -1,6 +1,6 @@
 # Miscellaneous
 
-## [System Performance](#system-performance)
+## [System Performance](system-performance)
 
 System performance refers to how well a computer or network system performs under various conditions. It is measured through various metrics that evaluate the efficiency and speed of system components. Key aspects of system performance include benchmarking, throughput, and latency.
 

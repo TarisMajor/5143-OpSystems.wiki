@@ -1,4 +1,4 @@
-# Miscellaneous (Heading)
+# Miscellaneous
 
 ## [System Performance](#system-performance)
 
@@ -6,7 +6,7 @@ System performance refers to how well a computer or network system performs unde
 
 ### [Benchmarking](#benchmarking)
 
-Benchmarking is the process of measuring the performance of a system or its components using standardized tests. These tests help to assess different aspects of system performance, including processing power, memory efficiency, and I/O capabilities. Benchmarks allow comparisons between systems or configurations, helping identify bottlenecks and areas for optimization.
+Benchmarking is the process of measuring the performance of a system or its components using standardized tests. These tests help assess system performance aspects, including processing power, memory efficiency, and I/O capabilities. Benchmarks allow comparisons between systems or configurations, helping identify bottlenecks and areas for optimization.
 
 ### [Throughput](#throughput)
 

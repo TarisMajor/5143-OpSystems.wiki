@@ -17,4 +17,3 @@ File and Network Troubleshooting: Helps detect issues with file or network opera
 Real-time and Post-mortem Debugging: Can trace running processes in real-time or be used to analyze historical logs from a previous execution.
 Usage:
 strace is typically used in the command line to trace the execution of a program.
-

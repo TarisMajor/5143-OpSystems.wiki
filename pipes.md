@@ -1,4 +1,4 @@
-Pipes were introduced by Ken Thompson as part of the Unix operating system in the early 1970s. They were designed to facilitate data transfer between processes without the need for files, making the system more modular and efficient.
+[Pipes](pipes) were introduced by Ken Thompson as part of the Unix operating system in the early 1970s. They were designed to facilitate data transfer between processes without the need for files, making the system more modular and efficient.
 
 Uses
 

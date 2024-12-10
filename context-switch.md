@@ -1,5 +1,6 @@
 Definition
-A context switch is the process of saving the state of a currently running process or thread and restoring the state of a previously paused process or thread. This mechanism enables multitasking in operating systems, where multiple processes or threads can share a single CPU or core. A context switch occurs when the operating system switches from one process or thread to another, allowing the CPU to execute different tasks seemingly simultaneously, despite having only one processor.
+
+A [context switch](context-switch) is the process of saving the state of a currently running process or thread and restoring the state of a previously paused process or thread. This mechanism enables multitasking in operating systems, where multiple processes or threads can share a single CPU or core. A context switch occurs when the operating system switches from one process or thread to another, allowing the CPU to execute different tasks seemingly simultaneously, despite having only one processor.
 
 The "context" refers to the state information of a process or thread, including the CPU registers, program counter, and other essential data that allow the process to continue from where it left off. During a context switch, the operating system saves the state of the current task (process or thread) to its Process Control Block (PCB) or Thread Control Block (TCB), then loads the state of the next task to be executed.
 

@@ -1,4 +1,4 @@
-A socket is an endpoint for sending or receiving data across a network. Sockets provide a standardized interface for network communication. They allow processes on different machines to communicate with each other over a network (or even within the same machine). Sockets can be used for both stream-based (TCP) and datagram-based (UDP) communication.
+A [socket](socket) is an endpoint for sending or receiving data across a network. Sockets provide a standardized interface for network communication. They allow processes on different machines to communicate with each other over a network (or even within the same machine). Sockets can be used for both stream-based (TCP) and datagram-based (UDP) communication.
 
 Inventor and Year of Invention
 

@@ -1,6 +1,6 @@
 Definition
 
-[Inter-Process Communication (IPC)](inter process communication ipc) refers to the methods and mechanisms that allow processes to exchange data or synchronize their actions. IPC is vital in systems where multiple processes or threads need to cooperate, share data, or execute in parallel. It allows processes to communicate while ensuring that the system remains stable and that shared resources are accessed correctly. The main IPC mechanisms include Pipes, Message Queues, Shared Memory, and Sockets, each offering different methods for data exchange and synchronization.
+[Inter-Process Communication](IPC)](inter process communication ipc) refers to the methods and mechanisms that allow processes to exchange data or synchronize their actions. IPC is vital in systems where multiple processes or threads need to cooperate, share data, or execute in parallel. It allows processes to communicate while ensuring that the system remains stable and that shared resources are accessed correctly. The main IPC mechanisms include Pipes, Message Queues, Shared Memory, and Sockets, each offering different methods for data exchange and synchronization.
 
 [Pipes](pipes)
 

@@ -1,6 +1,6 @@
 Hypervisor (Operating System)
 
-A [hypervisor](hypervisor), also known as a virtual machine monitor (VMM), is a key component in modern computing systems that enables the virtualization of hardware resources. It allows multiple virtual machines (VMs) to run concurrently on a single physical machine, each with its own isolated operating system. Hypervisors abstract the underlying hardware and create a virtualized environment that acts like multiple independent systems.
+A [hypervisor](hypervisors), also known as a virtual machine monitor (VMM), is a key component in modern computing systems that enables the virtualization of hardware resources. It allows multiple virtual machines (VMs) to run concurrently on a single physical machine, each with its own isolated operating system. Hypervisors abstract the underlying hardware and create a virtualized environment that acts like multiple independent systems.
 
 Hypervisors are widely used in data centers, cloud computing, and various types of virtualized environments to increase resource utilization, improve efficiency, and simplify management.
 

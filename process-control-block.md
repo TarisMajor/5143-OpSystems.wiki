@@ -1,10 +1,9 @@
-
-![download](https://github.com/user-attachments/assets/ca61dd38-c318-4144-944a-427d2d5b22cf)
-
-
 # [Process Control Block (PCB)](process-control-block)
 
 A Process Control Block (PCB) is a data structure used by the operating system to store all the essential information about a process during its execution. Each process in an operating system is associated with a PCB, which is created when the process is initiated and deleted once the process terminates. The PCB acts as a repository of the process's state, enabling the OS to manage and schedule processes efficiently.
+
+![download](https://github.com/user-attachments/assets/ca61dd38-c318-4144-944a-427d2d5b22cf)
+Figure: Basic structure of a process control block.
 
 Components of a Process Control Block
 The PCB contains various pieces of information required for process management, including:

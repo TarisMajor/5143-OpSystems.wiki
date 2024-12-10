@@ -1,3 +1,7 @@
+
+![Concepts-_Program_vs _Process_vs _Thread](https://github.com/user-attachments/assets/59fae662-9be5-40db-a635-7990bed2346a)
+
+
 # [Process Management](process-management)
 
 Process Management refers to the activities and mechanisms that an operating system uses to create, schedule, manage, and terminate processes. A process is an instance of a program in execution, and process management ensures that these processes are executed efficiently and concurrently. It involves allocating resources, providing process synchronization, handling inter-process communication (IPC), and ensuring the correct sequencing and state transitions of processes in a multitasking environment.

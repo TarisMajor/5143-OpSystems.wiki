@@ -5,6 +5,7 @@ Advanced Topics and Algorithms refer to specialized concepts, methodologies, and
 Key sub-topics in Advanced Topics and Algorithms include:
 
 [Virtualization](virtualization): The process of creating virtual instances of physical resources, enabling better resource utilization, isolation, and flexibility.
+
 [Hypervisors](hypervisors): Software layers that allow multiple virtual machines to run on a single physical machine, managing their resources and ensuring their independence.
 
 [Containerization](containerization): A lightweight form of virtualization that packages applications and their dependencies into containers, enabling portability and scalability.

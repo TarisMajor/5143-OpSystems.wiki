@@ -1,6 +1,7 @@
 ## Latency
 
 ![how_data_latency_is_measured-f_mobile](https://github.com/user-attachments/assets/c8c0a9f2-8958-4cfd-9cf0-7335876fa96f)
+
 Figure: Explaining how latency is measured.
 
 Latency refers to the time it takes for a system to respond to an input or request, often measured in milliseconds (ms). It is a critical metric in real-time applications such as online gaming, video conferencing, and financial trading, where delays can degrade user experience or lead to missed opportunities.

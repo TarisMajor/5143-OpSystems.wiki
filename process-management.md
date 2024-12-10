@@ -48,7 +48,7 @@ Multiprocessing involves using multiple CPUs or cores to execute processes concu
 
 Process synchronization involves ensuring that multiple processes do not conflict with each other when accessing shared resources. This is achieved through mechanisms such as semaphores, mutexes, and locks, which help avoid race conditions and ensure consistent results.
 
-8. [Inter-Process Communication (IPC)](ipc)
+8. [Inter-Process Communication (IPC)](inter-process-communication-ipc)
 
 IPC refers to the various mechanisms used by processes to communicate with one another, exchange data, and synchronize their actions. Common IPC methods include pipes, message queues, shared memory, and sockets.
 

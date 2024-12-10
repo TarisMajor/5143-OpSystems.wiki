@@ -1,5 +1,7 @@
 [Pipes](pipes) were introduced by Ken Thompson as part of the Unix operating system in the early 1970s. They were designed to facilitate data transfer between processes without the need for files, making the system more modular and efficient.
 
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.techtarget.com%2Fwhatis%2Fdefinition%2Fpipe&psig=AOvVaw3jmRxeE0D93grv92KpGr6I&ust=1733876920131000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKCj4YH5m4oDFQAAAAAdAAAAABAE
+
 Uses
 
 Pipes are often used in scenarios where data produced by one process must be consumed by another, such as:

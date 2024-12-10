@@ -34,7 +34,7 @@ Terminated: The process has finished execution.
 
 The PCB is a data structure that contains critical information about the process, including its state, program counter, CPU registers, memory management information, and I/O status. The PCB is maintained by the operating system for each process and is used for context switching.
 
-5. [Context Switching](context-switching)
+5. [Context Switching](context-switch)
 
 Context switching is the process of saving the state of a running process and loading the state of the next process that is scheduled to run. This allows the operating system to multitask by switching between processes and allocating CPU time efficiently.
 

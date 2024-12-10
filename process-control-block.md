@@ -6,6 +6,7 @@ A Process Control Block (PCB) is a data structure used by the operating system t
 Figure: Basic structure of a process control block.
 
 Components of a Process Control Block
+
 The PCB contains various pieces of information required for process management, including:
 
 Process Identification:
